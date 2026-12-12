@@ -252,7 +252,7 @@
               >
                 <ion-card-header>
                   <ion-row class="ion-align-items-center">
-                    <ion-col [size]="12" [sizeLg]="fullScreen ? 7 : 9">
+                    <ion-col [size]="12" sizeLg="">
                       <ion-card-title>
                         <ion-icon icon="checkmark-done" class="ion-padding-end" *ngIf="question.completedAt" />
                         <ion-text
@@ -278,22 +278,21 @@
                       class="messageActionsCol"
                       [class.ion-text-right]="!app.isInMobileMode()"
                       [size]="12"
-                      [sizeLg]="fullScreen ? 5 : 3"
+                      sizeLg="auto"
                     >
                       <ion-button
                         *ngIf="fullScreen"
+                        fill="clear"
                         [color]="projectedQuestionId === question.messageId ? 'primary' : 'medium'"
-                        fill="outline"
                         class="projectLiveButton"
-                        [class.isProjected]="projectedQuestionId === question.messageId"
                         (click)="toggleProjectQuestion(question)"
                         [title]="(projectedQuestionId === question.messageId ? 'MESSAGES.STOP_PROJECT' : 'MESSAGES.PROJECT') | translate"
+                        [attr.aria-label]="(projectedQuestionId === question.messageId ? 'MESSAGES.STOP_PROJECT' : 'MESSAGES.PROJECT') | translate"
                       >
                         <ion-icon
-                          slot="start"
+                          slot="icon-only"
                           [name]="projectedQuestionId === question.messageId ? 'easel' : 'easel-outline'"
                         ></ion-icon>
-                        <b>{{ (projectedQuestionId === question.messageId ? 'MESSAGES.PROJECTING' : 'MESSAGES.PROJECT') | translate }}</b>
                       </ion-button>
                       <ion-button
                         fill="clear"

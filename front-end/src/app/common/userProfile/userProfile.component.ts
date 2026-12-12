@@ -220,13 +220,13 @@ import { QuestionsService } from '@tabs/topics/questions/questions.service';
         </ion-item>
 
         <ng-container *ngIf="isCurrentUser">
-          <ion-item button (click)="openCredits()">
-            <ion-icon name="document-text-outline" slot="start" />
-            <ion-label>{{ 'PROFILE.CREDITS_AND_LICENSE' | translate }}</ion-label>
-          </ion-item>
           <ion-item *ngIf="_app.configurations.supportEmail" button (click)="sendFeedback()">
             <ion-icon name="help-buoy-outline" slot="start" />
             <ion-label>{{ 'PROFILE.FEEDBACK_OR_HELP' | translate }}</ion-label>
+          </ion-item>
+          <ion-item button (click)="openCredits()">
+            <ion-icon name="document-text-outline" slot="start" />
+            <ion-label>{{ 'PROFILE.CREDITS_AND_LICENSE' | translate }}</ion-label>
           </ion-item>
           <ion-item button (click)="_app.logout()">
             <ion-icon name="log-out-outline" slot="start" />
