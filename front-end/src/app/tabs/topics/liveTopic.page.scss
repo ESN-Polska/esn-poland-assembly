@@ -113,7 +113,7 @@ ion-list.messagesList {
         }
       }
 
-      ion-button:not(.projectLiveButton) {
+      ion-button {
         --padding-top: 0;
         --padding-bottom: 0;
         --padding-start: 8px;
@@ -136,29 +136,6 @@ ion-list.messagesList {
           min-width: 16px;
           text-align: left;
           font-variant-numeric: tabular-nums;
-        }
-      }
-
-      ion-button.projectLiveButton {
-        --padding-top: 0 !important;
-        --padding-bottom: 0 !important;
-        --padding-start: 14px !important;
-        --padding-end: 14px !important;
-        height: 36px;
-        min-width: 128px;
-        font-weight: 600;
-        font-size: 0.95em;
-        letter-spacing: 0.3px;
-        margin: 0;
-        --border-radius: 8px;
-
-        ion-icon[slot='start'] {
-          margin-inline-end: 6px;
-          font-size: 1.15em;
-        }
-
-        &.isProjected {
-          --border-width: 2px;
         }
       }
     }
